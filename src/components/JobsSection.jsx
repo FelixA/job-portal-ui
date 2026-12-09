@@ -33,7 +33,7 @@ const JobsSection = () => {
         filtered = [...filtered].sort((a, b) => b.salary.max - a.salary.max)
         break
       case 'Remote':
-        filtered = filtered.filter(job => job.remote)
+        filtered = filtered.filter(job => job.workType === 'Remote')
         break
       default:
         break
